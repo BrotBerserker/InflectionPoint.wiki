@@ -1,1 +1,1 @@
-InflectionPoint Wiki || [[Home]] ||
+| [[Home]] |
