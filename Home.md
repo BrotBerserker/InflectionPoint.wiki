@@ -1,2 +1,3 @@
 Welcome to the InflectionPoint wiki!
-# Interesting Pages
+## Interesting Pages
+[[Conventions]]
