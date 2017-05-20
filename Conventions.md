@@ -1,6 +1,6 @@
 # Naming Conventions
 ## C++
-### UFUNCTIONS
+### UFUNCTIONs
 - Kategorie:  `Category="InflectionPoint|{Unterkategorie}"`
 
 # Coding Conventions
